@@ -1,0 +1,30 @@
+{
+  "name": "consulting-copilot",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Consulting Co-pilot (working name): admin, team and client views for an AI co-pilot on the Atlas pattern.",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "typecheck": "tsc --noEmit",
+    "reset": "rm -f .data/state.json"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.16.0",
+    "lucide-react": "1.81.0",
+    "next": "15.5.29",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "server-only": "0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.9",
+    "@types/react": "19.1.10",
+    "@types/react-dom": "19.1.7",
+    "autoprefixer": "10.4.21",
+    "postcss": "8.5.6",
+    "tailwindcss": "3.4.19",
+    "typescript": "5.9.2"
+  }
+}
